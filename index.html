@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviso de Privacidad - Plataforma Educativa IA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.3;
+            color: #000000;
+            background-color: #e8e8e8;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+
+        .header {
+            background: #4a4a4a;
+            color: #d0d0d0;
+            padding: 25px 40px;
+            text-align: center;
+            border-bottom: 1px solid #333;
+        }
+
+        .header h1 {
+            font-size: 1.6em;
+            font-weight: 700;
+            letter-spacing: 0;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .header .subtitle {
+            font-size: 0.85em;
+            font-weight: 400;
+            opacity: 0.8;
+        }
+
+        .content {
+            padding: 20px 80px 30px;
+        }
+
+        .metadata {
+            background-color: #f5f5f5;
+            border: 1px solid #ccc;
+            padding: 12px 18px;
+            margin-bottom: 20px;
+            font-size: 0.75em;
+        }
+
+        .metadata p {
+            margin: 3px 0;
+            line-height: 1.4;
+        }
+
+        .metadata strong {
+            color: #000;
+        }
+
+        h2 {
+            color: #000000;
+            font-size: 1.1em;
+            font-weight: 700;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #000;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #000000;
+            font-size: 0.95em;
+            font-weight: 700;
+            margin-top: 18px;
+            margin-bottom: 8px;
+            text-decoration: underline;
+        }
+
+        p {
+            margin-bottom: 8px;
+            text-align: justify;
+            font-size: 0.85em;
+            line-height: 1.35;
+        }
+
+        ul, ol {
+            margin: 8px 0 8px 25px;
+        }
+
+        li {
+            margin-bottom: 4px;
+            text-align: justify;
+            font-size: 0.85em;
+            line-height: 1.35;
+        }
+
+        .data-box {
+            background-color: #fafafa;
+            border: 1px solid #bbb;
+            padding: 15px;
+            margin: 12px 0;
+        }
+
+        .data-box h4 {
+            color: #000;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.75em;
+            border: 1px solid #000;
+        }
+
+        table thead {
+            background-color: #d0d0d0;
+            color: #000;
+        }
+
+        table th {
+            padding: 8px;
+            text-align: left;
+            font-weight: 700;
+            border: 1px solid #000;
+        }
+
+        table td {
+            padding: 8px;
+            border: 1px solid #000;
+            line-height: 1.3;
+        }
+
+        table tbody tr:nth-child(even) {
+            background-color: #f5f5f5;
+        }
+
+        .warning-box {
+            background-color: #f9f9f9;
+            border: 1px solid #888;
+            padding: 12px 15px;
+            margin: 12px 0;
+        }
+
+        .warning-box strong {
+            color: #000;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9em;
+            text-decoration: underline;
+        }
+
+        .info-box {
+            background-color: #f9f9f9;
+            border: 1px solid #888;
+            padding: 12px 15px;
+            margin: 12px 0;
+        }
+
+        .info-box strong {
+            color: #000;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9em;
+            text-decoration: underline;
+        }
+
+        .legal-declaration {
+            background-color: #f5f5f5;
+            border: 2px solid #000;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        .legal-declaration h4 {
+            color: #000;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+        .checkbox-area {
+            background-color: #fafafa;
+            border: 1px solid #888;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .checkbox-item {
+            margin: 8px 0;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            margin-right: 8px;
+            margin-top: 2px;
+            width: 14px;
+            height: 14px;
+        }
+
+        .checkbox-item label {
+            flex: 1;
+            font-size: 0.8em;
+            line-height: 1.3;
+        }
+
+        .faq {
+            background-color: #f5f5f5;
+            padding: 18px;
+            margin: 20px 0;
+            border: 1px solid #bbb;
+        }
+
+        .faq h3 {
+            color: #000;
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+
+        .faq h3:first-of-type {
+            margin-top: 0;
+        }
+
+        .footer {
+            background-color: #4a4a4a;
+            color: #d0d0d0;
+            padding: 20px 40px;
+            text-align: center;
+            font-size: 0.75em;
+            border-top: 1px solid #333;
+        }
+
+        .footer p {
+            margin: 6px 0;
+            line-height: 1.4;
+        }
+
+        .acceptance-section {
+            background: #4a4a4a;
+            color: #d0d0d0;
+            padding: 20px;
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .acceptance-section h3 {
+            color: #d0d0d0;
+            margin: 0 0 12px 0;
+            font-size: 1em;
+            text-decoration: none;
+        }
+
+        .acceptance-section p {
+            font-size: 0.85em;
+            text-align: center;
+        }
+
+        strong {
+            color: #000;
+            font-weight: 700;
+        }
+
+        .section-divider {
+            height: 1px;
+            background: #000;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 20px 15px;
+            }
+
+            .header h1 {
+                font-size: 1.3em;
+            }
+
+            .content {
+                padding: 15px 20px;
+            }
+
+            .footer {
+                padding: 15px 20px;
+            }
+
+            table {
+                font-size: 0.7em;
+            }
+
+            table th, table td {
+                padding: 6px;
+            }
+        }
+
+        @media print {
+            body {
+                background-color: white;
+            }
+
+            .container {
+                box-shadow: none;
+            }
+
+            .header {
+                background: #4a4a4a;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Aviso de Privacidad</h1>
+            <div class="subtitle">Plataforma Educativa IA - Plataforma Educativa Inteligente</div>
+        </div>
+
+        <div class="content">
+            <div class="metadata">
+                <p><strong>Última Actualización:</strong> 14 de noviembre de 2025</p>
+                <p><strong>Vigencia:</strong> Este Aviso de Privacidad es vigente a partir de su publicación y permanecerá vigente hasta que sea modificado</p>
+                <p><strong>Fundamento Legal:</strong> Ley Federal de Protección de Datos Personales en Posesión de Particulares (LFPDPPP)</p>
+            </div>
+
+            <h2>1. Responsable del Tratamiento de Datos Personales</h2>
+            <p><strong>Plataforma Educativa IA</strong> ("La Plataforma"), es responsable del tratamiento de los datos personales que se recaben a través de este sitio web y la aplicación móvil.</p>
+            <p>La Plataforma opera bajo los principios de transparencia, legalidad y protección de datos personales conforme a la normativa aplicable de privacidad.</p>
+
+            <h2>2. Datos Personales que se Recaban</h2>
+            <p>Para proveer los servicios de la Plataforma, recabaremos los siguientes datos personales:</p>
+
+            <div class="data-box">
+                <h4>Datos de Identificación:</h4>
+                <ul>
+                    <li>Nombre completo</li>
+                    <li>Correo electrónico institucional</li>
+                    <li>Institución educativa</li>
+                </ul>
+            </div>
+
+            <div class="data-box">
+                <h4>Datos de Contexto Académico:</h4>
+                <ul>
+                    <li>Nivel educativo en el que imparte (primaria, secundaria, universidad)</li>
+                    <li>Materias o temas de interés</li>
+                    <li>Cantidad de estudiantes</li>
+                </ul>
+            </div>
+
+            <div class="data-box">
+                <h4>Datos Generados por el Uso de la Plataforma:</h4>
+                <ul>
+                    <li>Consultas en lenguaje natural realizadas al asistente pedagógico</li>
+                    <li>Documentos y materiales educativos cargados a la biblioteca digital</li>
+                    <li>Materiales generados (guías de estudio, planes de clase, ejercicios)</li>
+                    <li>Historial de búsquedas y consultas</li>
+                    <li>Patrones de uso de la plataforma</li>
+                </ul>
+            </div>
+
+            <h2>3. Finalidades del Tratamiento</h2>
+            <p>Sus datos personales serán utilizados para las siguientes finalidades <strong>primarias y necesarias:</strong></p>
+
+            <ol>
+                <li><strong>Crear y administrar su cuenta de usuario</strong> en la Plataforma como docente</li>
+                <li><strong>Permitir la carga y almacenamiento</strong> de sus recursos educativos en la biblioteca digital</li>
+                <li><strong>Procesar sus consultas</strong> en lenguaje natural para ofrecerle resultados de búsqueda inteligente</li>
+                <li><strong>Generar automáticamente materiales educativos personalizados</strong>, como guías de estudio, ejercicios y planes de clase, adaptados a su contexto y nivel educativo</li>
+                <li><strong>Permitir la exportación</strong> de los planes de clase generados en formato DOCX/PDF</li>
+                <li><strong>Ofrecer recomendaciones</strong> de técnicas pedagógicas, recursos relacionados y contenido complementario</li>
+                <li><strong>Utilizar sus documentos cargados para mejorar nuestros modelos de Machine Learning</strong>, permitiéndole acceder a mejores búsquedas, clasificaciones más precisas y generación de materiales de mayor calidad</li>
+                <li><strong>Analizar patrones de uso</strong> para mejorar la calidad del servicio (análisis agregado, no individual)</li>
+                <li><strong>Garantizar la seguridad</strong> de la Plataforma e identificar uso fraudulento</li>
+            </ol>
+
+            <div class="warning-box">
+                <strong>Importante:</strong>
+                <p>La Plataforma no utilizará sus datos personales para finalidades secundarias o comerciales.</p>
+            </div>
+
+            <h3>3.1 Uso de Documentos para Entrenamiento de Modelos</h3>
+            
+            <div class="info-box">
+                <strong>Consentimiento para Mejora de Modelos</strong>
+                <p>Al cargar documentos educativos a la Plataforma Educativa IA, usted autoriza el tratamiento de estos documentos para:</p>
+            </div>
+
+            <ul>
+                <li><strong>Entrenar y mejorar nuestros modelos de Machine Learning</strong> (clustering, clasificación, extracción de keywords)</li>
+                <li><strong>Optimizar algoritmos de búsqueda semántica</strong> para ofrecerle mejores resultados</li>
+                <li><strong>Refinar la generación automática de materiales</strong> educativos para mayor precisión y relevancia</li>
+                <li><strong>Mejorar la detección de patrones temáticos</strong> en su biblioteca personal</li>
+            </ul>
+
+            <p><strong>Estos entrenamientos utilizarán exclusivamente:</strong></p>
+            <ul>
+                <li>Contenido agregado de múltiples usuarios (nunca datos individuales aislados)</li>
+                <li>Patrones pedagógicos y temáticos generales</li>
+                <li>Información desidentificada que no permite rastrear documentos específicos</li>
+            </ul>
+
+            <p><strong>Protecciones:</strong></p>
+            <ul>
+                <li>Sus documentos no serán compartidos públicamente</li>
+                <li>No serán utilizados para entrenar modelos de terceros sin su consentimiento</li>
+                <li>El entrenamiento es exclusivo para mejorar sus resultados en la Plataforma</li>
+                <li>Puede optar por no participar en este entrenamiento (ver sección 3.2)</li>
+            </ul>
+
+            <p><strong>Beneficios Directos:</strong></p>
+            <ul>
+                <li>Búsquedas más precisas adaptadas a su contexto educativo</li>
+                <li>Recomendaciones de recursos más relevantes</li>
+                <li>Generación de materiales de mejor calidad</li>
+                <li>Clasificación automática más exacta de sus documentos</li>
+            </ul>
+
+            <h3>3.2 Opción de No Participación en Entrenamientos</h3>
+            <p>Usted tiene derecho a <strong>optar por no participar</strong> en el entrenamiento de modelos. Para esto:</p>
+            <ol>
+                <li>Acceda a la sección "Privacidad y Datos" en su perfil</li>
+                <li>Desactive la opción: "Permitir uso de mis documentos para mejorar modelos"</li>
+                <li>Confirme su decisión</li>
+            </ol>
+
+            <p><strong>Si elige no participar:</strong></p>
+            <ul>
+                <li>La Plataforma seguirá funcionando normalmente</li>
+                <li>Sus búsquedas y recomendaciones utilizarán modelos base (sin personalización)</li>
+                <li>La calidad de los resultados puede ser menor</li>
+                <li>Los beneficios descritos arriba no se aplicarán a su cuenta</li>
+            </ul>
+            <p>Puede cambiar esta preferencia en cualquier momento a través de su panel de configuración.</p>
+
+            <h3>3.3 Responsabilidad sobre Documentos Cargados</h3>
+            
+            <div class="legal-declaration">
+                <h4>Declaración de Legitimidad</h4>
+                <p>Al cargar documentos a la Plataforma Educativa IA, usted declara y garantiza que:</p>
+                <ol>
+                    <li><strong>Los documentos son de su autoría o tiene derechos sobre ellos:</strong> Usted es el propietario legítimo o posee autorización válida para utilizar, reproducir y distribuir los documentos que carga.</li>
+                    <li><strong>Respeta derechos de terceros:</strong> Los documentos no violan derechos de autor, marcas registradas, secretos comerciales o cualquier otro derecho intelectual de terceras personas.</li>
+                    <li><strong>Cumple con normativa aplicable:</strong> Los contenidos cumplen con todas las leyes y regulaciones vigentes, incluyendo leyes educativas, de protección de datos y de derechos de autor.</li>
+                    <li><strong>Autoridad para autorizar uso:</strong> Usted tiene la autoridad legal para autorizar a la Plataforma el tratamiento de estos documentos conforme se describe en este Aviso de Privacidad.</li>
+                </ol>
+            </div>
+
+            <p><strong>Responsabilidad Exclusiva del Usuario:</strong></p>
+            <p>La Plataforma Educativa IA <strong>NO es responsable</strong> por:</p>
+            <ul>
+                <li>Documentos que infrinjan derechos de autor o propiedad intelectual de terceros</li>
+                <li>Contenidos que violen leyes o regulaciones aplicables</li>
+                <li>Materiales que contengan información falsa, engañosa o difamatoria</li>
+                <li>Documentos cargados sin autorización del propietario legítimo</li>
+                <li>Consecuencias legales derivadas de la carga de documentos no legítimos</li>
+            </ul>
+
+            <p><strong>Usted es el único responsable</strong> de garantizar que los documentos que carga a la Plataforma:</p>
+            <ul>
+                <li>Son legítimos y de su propiedad</li>
+                <li>No infringen derechos de terceros</li>
+                <li>Cumplen con toda la normativa aplicable</li>
+                <li>Pueden ser legalmente procesados y tratados</li>
+            </ul>
+
+            <div class="info-box">
+                <strong>Confianza y Buena Fe</strong>
+                <p>La Plataforma Educativa IA opera bajo el principio de confianza y buena fe, asumiendo que todos los documentos cargados por los usuarios cumplen con los requisitos anteriores. Sin embargo, la Plataforma se reserva el derecho de:</p>
+                <ul>
+                    <li>Investigar denuncias sobre documentos ilegítimos</li>
+                    <li>Eliminar documentos que violen derechos de terceros</li>
+                    <li>Suspender la cuenta de usuarios que carguen documentos no autorizados reiteradamente</li>
+                    <li>Cooperar con autoridades competentes en investigaciones de infracción de derechos</li>
+                </ul>
+            </div>
+
+            <p><strong>Procedimiento para Denuncias:</strong></p>
+            <p>Si considera que un documento cargado en la Plataforma infringe sus derechos de autor o propiedad intelectual, contacte a través de los medios especificados en este Aviso de Privacidad. La Plataforma investigará la denuncia conforme a la ley y tomará acciones apropiadas.</p>
+
+            <div class="section-divider"></div>
+
+            <h3>3.4 Responsabilidad Documentada del Usuario - Declaración Bajo Protesta</h3>
+            
+            <div class="legal-declaration">
+                <h4>Declaración Legal</h4>
+                <p>Al utilizar la Plataforma Educativa IA y cargar documentos, el usuario <strong>DECLARA BAJO PROTESTA</strong> (conforme a lo dispuesto en el Artículo 286 del Código Penal Federal) que:</p>
+
+                <h4 style="margin-top: 25px;">a) DOCUMENTOS SON LEGALES Y AUTORIZADOS</h4>
+                <ul>
+                    <li>Los documentos cargados son de su autoría o cuenta con autorización escrita explícita del propietario original</li>
+                    <li>No son plagios, robos, ni reproducciones no autorizadas</li>
+                    <li>No contienen contenido falsificado o con información atribuida incorrectamente</li>
+                    <li>Cumplen integralmente con la Ley Federal de Derechos de Autor</li>
+                </ul>
+
+                <h4 style="margin-top: 25px;">b) RESPONSABILIDAD CRIMINAL ASUMIDA</h4>
+                <p>El usuario entiende que:</p>
+                <ul>
+                    <li>Cargar documentos robados o plagiados sin autorización es <strong>DELITO</strong> (Artículos 255-260 del Código Penal Federal)</li>
+                    <li>Falsificar autorías o atribuir incorrectamente autoría es <strong>DELITO PENAL</strong> (Artículo 256 del Código Penal Federal)</li>
+                    <li>Violar derechos de autor intencionalmente es <strong>DELITO FEDERAL</strong> (Artículo 258 de la Ley Federal de Derechos de Autor)</li>
+                    <li>Por lo anterior, asume responsabilidad criminal por sus acciones</li>
+                </ul>
+
+                <h4 style="margin-top: 25px;">c) RESPONSABILIDAD CIVIL Y PATRIMONIAL</h4>
+                <p>El usuario ACEPTA RESPONSABILIDAD TOTAL y se INDEMNIZA a sí mismo por:</p>
+                <ul>
+                    <li>Reclamaciones de infracción de derechos de autor de terceros</li>
+                    <li>Demandas civiles por daño a reputación o difamación</li>
+                    <li>Multas administrativas impuestas por autoridades (INDAUTOR, PROFECO, etc.)</li>
+                    <li>Costos legales de defensa de la Plataforma ante reclamaciones</li>
+                    <li>Daños y perjuicios inherentes a las acciones del usuario</li>
+                    <li>Costos de remediación y retiro de contenido ilícito</li>
+                </ul>
+
+                <h4 style="margin-top: 25px;">d) INDEMNIZACIÓN A LA PLATAFORMA</h4>
+                <p>El usuario INDEMNIZA Y MANTIENE INDEMNE a la Plataforma Educativa IA de:</p>
+                <ul>
+                    <li>Todas y cada una de las reclamaciones de terceros</li>
+                    <li>Costos de honorarios de abogados (que seleccionará la Plataforma)</li>
+                    <li>Gastos de investigación y remediación</li>
+                    <li>Multas administrativas que reciba la Plataforma</li>
+                    <li>Demandas relacionadas con contenido cargado por el usuario</li>
+                    <li>Daños directos e indirectos derivados de las acciones del usuario</li>
+                </ul>
+
+                <h4 style="margin-top: 25px;">e) CONSENTIMIENTO PARA ACCIONES CORRECTIVAS</h4>
+                <p>El usuario CONSIENTE que la Plataforma puede:</p>
+                <ul>
+                    <li>Remover contenido ilícito <strong>inmediatamente SIN aviso previo</strong></li>
+                    <li>Cancelar la cuenta <strong>sin devolución de pagos o créditos</strong></li>
+                    <li>Retener y compartir datos de identificación con autoridades (Ministerio Público, PROFECO, INDAUTOR, INAI)</li>
+                    <li>Reportar la conducta a entidades regulatorias competentes</li>
+                    <li>Impedir acceso permanente a la Plataforma</li>
+                </ul>
+
+                <h4 style="margin-top: 25px;">f) REGISTRO Y CONSECUENCIAS LEGALES</h4>
+                <p>Esta declaración:</p>
+                <ul>
+                    <li>Queda registrada electrónicamente con <strong>fecha, hora, dirección IP y dispositivo</strong> del usuario</li>
+                    <li>Es válida como <strong>prueba ante cualquier autoridad o tribunal</strong></li>
+                    <li>Puede ser proporcionada al Ministerio Público para investigaciones penales</li>
+                    <li>Tiene <strong>consecuencias legales</strong> bajo el Artículo 286 del Código Penal Federal (falsedad de declaración)</li>
+                    <li>El usuario entiende que hacer declaración falsa bajo protesta es delito</li>
+                </ul>
+            </div>
+
+            <h2>4. Transferencias Internacionales de Datos Personales</h2>
+            <p>Su tratamiento de datos requiere transferencia a terceros proveedores de servicios tecnológicos en otros países. A continuación, especificamos todas las transferencias:</p>
+
+            <h3>4.1 Transferencias Requeridas para Funcionamiento del Servicio</h3>
+
+            <p><strong>Proveedor: DeepSeek (República Popular China)</strong></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspecto</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Datos Transferidos</strong></td>
+                        <td>Consultas en lenguaje natural, instrucciones de usuario</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Propósito</strong></td>
+                        <td>Procesamiento mediante Modelo de Lenguaje (LLM) para generar respuestas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Base Jurídica</strong></td>
+                        <td>Consentimiento + Contrato Necesario para Servicio (LFPDPPP Art. 6 I y IV)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Protecciones Técnicas</strong></td>
+                        <td>Encriptación TLS 1.3 en tránsito, Contrato de Confidencialidad</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Riesgos Informados</strong></td>
+                        <td>Datos salen de México, posible acceso por autoridades chinas, gobierno de China puede requerir información</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Usuario Acepta</strong></td>
+                        <td>Riesgo potencial de acceso por autoridades chinas o terceros</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Proveedor: OpenAI (Estados Unidos - California)</strong></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspecto</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Datos Transferidos</strong></td>
+                        <td>Consultas, instrucciones para generación de contenido educativo</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Propósito</strong></td>
+                        <td>Procesamiento mediante Modelos de Lenguaje para generación de materiales</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Base Jurídica</strong></td>
+                        <td>Consentimiento + Contrato Necesario para Servicio (LFPDPPP Art. 6 I y IV)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Protecciones Técnicas</strong></td>
+                        <td>Encriptación TLS 1.3, Contrato Data Processing Agreement (DPA), cumple estándares internacionales</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Riesgos Informados</strong></td>
+                        <td>Datos en USA, posible acceso bajo CLOUD Act (Ley Clarifying Lawful Overseas Use of Data), autoridades USA pueden requerir información sin aviso</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Usuario Acepta</strong></td>
+                        <td>Riesgo potencial de acceso por autoridades estadounidenses bajo CLOUD Act</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Proveedor: Amazon S3 (Estados Unidos - Multiple regions)</strong></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspecto</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Datos Transferidos</strong></td>
+                        <td>Documentos educativos completos (PDF, DOCX, imágenes)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Propósito</strong></td>
+                        <td>Almacenamiento duradero, redundancia geográfica, disponibilidad 24/7</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Base Jurídica</strong></td>
+                        <td>Necesario para Prestación del Servicio (LFPDPPP Art. 6 IV)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Protecciones Técnicas</strong></td>
+                        <td>Encriptación AES-256 en reposo, Encriptación TLS 1.3 en tránsito, Contrato de Asociado de Datos AWS, Copias de seguridad automatizadas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Riesgos Informados</strong></td>
+                        <td>Documentos almacenados en servidores USA, acceso potencial bajo CLOUD Act, copias redundantes en múltiples ubicaciones</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Usuario Acepta</strong></td>
+                        <td>Almacenamiento de documentos completos en infraestructura USA</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Proveedor: Pinecone (Estados Unidos)</strong></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspecto</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Datos Transferidos</strong></td>
+                        <td>Embeddings vectoriales (datos transformados, NO datos originales)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Propósito</strong></td>
+                        <td>Búsqueda semántica eficiente, almacenamiento de índices de similitud</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Base Jurídica</strong></td>
+                        <td>Necesario para Funcionalidad Principal (LFPDPPP Art. 6 IV)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Protecciones Técnicas</strong></td>
+                        <td>Datos anonimizados/transformados en vectores 384-dimensionales, Encriptación TLS 1.3, Contrato de Confidencialidad</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Riesgos Informados</strong></td>
+                        <td>Datos transformados (no originales), ubicados en USA, potencial acceso legal bajo CLOUD Act</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Usuario Acepta</strong></td>
+                        <td>Almacenamiento de representaciones vectoriales de contenido</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>4.2 Consentimiento Explícito Requerido para Transferencias</h3>
+            
+            <div class="checkbox-area">
+                <p style="font-weight: 600; margin-bottom: 20px; color: #1e3c72; font-size: 1.1em;">CONSENTIMIENTO OBLIGATORIO DURANTE REGISTRO:</p>
+                
+                <div class="checkbox-item">
+                    <input type="checkbox" id="consent1" disabled>
+                    <label for="consent1">He leído y entiendo que mis datos personales, consultas, y documentos serán transferidos a servidores en Estados Unidos (Amazon S3, OpenAI, Pinecone) y China (DeepSeek).</label>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="consent2" disabled>
+                    <label for="consent2">He leído los riesgos mencionados arriba, incluyendo posible acceso por autoridades estadounidenses bajo CLOUD Act y autoridades chinas.</label>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="consent3" disabled>
+                    <label for="consent3">ACEPTO ESTAS TRANSFERENCIAS y reconozco que son necesarias para que la Plataforma funcione correctamente.</label>
+                </div>
+
+                <div class="checkbox-item">
+                    <input type="checkbox" id="consent4" disabled>
+                    <label for="consent4">AUTORIZO explícitamente estos tratamientos internacionales de datos.</label>
+                </div>
+
+                <p style="margin-top: 20px; font-style: italic; color: #721c24;"><strong>Nota:</strong> No se puede usar la plataforma sin aceptar estas transferencias.</p>
+            </div>
+
+            <h3>4.3 Protecciones Equivalentes Documentadas</h3>
+            <p>La Plataforma implementa protecciones equivalentes a las de México:</p>
+            <ul>
+                <li><strong>Encriptación:</strong> Todos los datos en tránsito utilizan TLS 1.3 (estándar internacional)</li>
+                <li><strong>Almacenamiento:</strong> Datos en reposo utilizan AES-256 (nivel militar)</li>
+                <li><strong>Contratos:</strong> Todos los proveedores firman acuerdos de confidencialidad y protección de datos</li>
+                <li><strong>Auditoría:</strong> Logs de acceso a datos, disponibles para revisión</li>
+                <li><strong>Integridad:</strong> Monitoreo continuo de anomalías, alertas de acceso no autorizado</li>
+            </ul>
+
+            <h2>5. Mecanismos para Ejercer sus Derechos ARCO</h2>
+            <p>Usted tiene el derecho constitucional a Acceder, Rectificar, Cancelar sus datos personales, u Oponerse al tratamiento de los mismos (derechos ARCO) conforme a la Ley Federal de Protección de Datos Personales en Posesión de Particulares.</p>
+
+            <h3>5.1 Procedimiento General</h3>
+            
+            <p><strong>Solicitud de Derechos ARCO:</strong></p>
+            <p>Medios de contacto para presentar solicitud:</p>
+            <ul>
+                <li>Correo electrónico: <code>privacidad@plataforma-educativa-ia.edu.mx</code> (pendiente)</li>
+                <li>Formulario en línea: En desarrollo</li>
+                <li>Por escrito: Método a especificar</li>
+            </ul>
+
+            <p><strong>Información Requerida en la Solicitud:</strong></p>
+            <p>La solicitud debe incluir:</p>
+            <ol>
+                <li>Nombre completo del usuario</li>
+                <li>Correo electrónico o teléfono de contacto</li>
+                <li>Identificación del derecho que desea ejercer (Acceso, Rectificación, Cancelación, Oposición)</li>
+                <li>Descripción clara del derecho solicitado</li>
+                <li>Copia de identificación oficial (para verificación)</li>
+            </ol>
+
+            <p><strong>Plazo de Respuesta:</strong></p>
+            <ul>
+                <li>La Plataforma responderá dentro de <strong>20 días hábiles</strong> contados a partir de la recepción de la solicitud, conforme a LFPDPPP Artículo 56</li>
+                <li>Si la solicitud es compleja, se puede extender hasta <strong>20 días hábiles adicionales</strong> (máximo 40 días)</li>
+                <li>Se le notificará si se extiende el plazo</li>
+            </ul>
+
+            <h3>5.2 Derecho de Acceso</h3>
+            
+            <p><strong>¿Qué es?</strong></p>
+            <p>El derecho a obtener información sobre qué datos personales tiene la Plataforma sobre usted.</p>
+
+            <p><strong>¿Qué puede solicitar?</strong></p>
+            <p>Acceso TOTAL a:</p>
+            <ul>
+                <li>Datos de perfil (nombre, email, institución, nivel educativo)</li>
+                <li>Historial de búsquedas y consultas realizadas</li>
+                <li>Documentos que ha cargado (lista con metadatos)</li>
+                <li>Historial de materiales generados</li>
+                <li>Preferencias de configuración</li>
+                <li>Registros de consentimiento</li>
+                <li>Cambios de datos realizados</li>
+            </ul>
+
+            <div class="warning-box">
+                <strong>¿QUÉ NO PUEDE SOLICITAR? (Restricciones Legales Válidas)</strong>
+                <p>La Plataforma NO proporciona:</p>
+                <ol>
+                    <li><strong>Datos Técnicos de Seguridad</strong> - RESTRICCIÓN: Art. 70 LFPDPPP
+                        <ul>
+                            <li>Métodos de detección de fraude</li>
+                            <li>Sistemas de monitoreo de anomalías</li>
+                            <li>Credenciales de acceso</li>
+                            <li>Arquitectura de seguridad</li>
+                            <li><em>Justificación:</em> Revelar esto comprometería la seguridad del sistema para todos los usuarios</li>
+                        </ul>
+                    </li>
+                    <li><strong>Información de Terceros Protegida</strong> - RESTRICCIÓN: Art. 9 LFPDPPP
+                        <ul>
+                            <li>Datos de otros usuarios (aunque usted interactuó con ellos)</li>
+                            <li>Información sobre otros usuarios que descargaron sus documentos</li>
+                            <li><em>Justificación:</em> Protege privacidad de otros usuarios</li>
+                        </ul>
+                    </li>
+                    <li><strong>Datos Anonimizados/Agregados</strong> - RESTRICCIÓN: Art. 33 LFPDPPP
+                        <ul>
+                            <li>Datos estadísticos agregados (sin identificación)</li>
+                            <li>Datos transformados en embeddings vectoriales</li>
+                            <li>Información de entrenamiento de modelos (cuando es anónima)</li>
+                            <li><em>Justificación:</em> No son datos personales identificables</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <p><strong>Formato de Entrega:</strong></p>
+            <p>Los datos se proporcionarán en:</p>
+            <ul>
+                <li>Formato digital legible (Excel, PDF, JSON)</li>
+                <li>Estructura clara y organizada</li>
+                <li>Dentro de 10 días hábiles después de respuesta inicial</li>
+            </ul>
+
+            <p><strong>Costo:</strong></p>
+            <ul>
+                <li>Acceso: <strong>GRATUITO</strong> (sin costo para usuario)</li>
+            </ul>
+
+            <h3>5.3 Derecho de Rectificación</h3>
+            
+            <p><strong>¿Qué es?</strong></p>
+            <p>El derecho a corregir datos personales que sean inexactos, incompletos o desactualizados.</p>
+
+            <p><strong>¿Qué puede rectificar?</strong></p>
+            <ul>
+                <li>Nombre completo</li>
+                <li>Correo electrónico</li>
+                <li>Institución educativa</li>
+                <li>Nivel educativo</li>
+                <li>Materias o temas de interés</li>
+                <li>Teléfono (si proporcionó)</li>
+            </ul>
+
+            <p><strong>¿Qué NO puede rectificar?</strong></p>
+            <ul>
+                <li>Documentos que cargó (es su responsabilidad)</li>
+                <li>Historial de búsquedas (son datos históricos)</li>
+                <li>Materiales generados (puede solicitar eliminación en su lugar)</li>
+                <li>Logs de auditoría (registros de sistema)</li>
+            </ul>
+
+            <p><strong>Procedimiento de Rectificación:</strong></p>
+            <ol>
+                <li>Solicitar rectificación indicando el dato incorrecto</li>
+                <li>Proporcionar información correcta</li>
+                <li>Plataforma verifica y actualiza dentro de <strong>10 días hábiles</strong></li>
+                <li>Confirmación enviada por correo</li>
+            </ol>
+
+            <p><strong>Costo:</strong></p>
+            <ul>
+                <li>Rectificación: <strong>GRATUITO</strong> (sin costo)</li>
+            </ul>
+
+            <h3>5.4 Derecho de Cancelación</h3>
+            
+            <p><strong>¿Qué es?</strong></p>
+            <p>El derecho a solicitar que se eliminen sus datos personales de los registros de la Plataforma.</p>
+
+            <p><strong>¿Qué se elimina?</strong></p>
+            <ul>
+                <li>Datos de perfil</li>
+                <li>Historial de búsquedas y consultas</li>
+                <li>Materiales generados</li>
+                <li>Registros de consentimiento</li>
+                <li>Preferencias de usuario</li>
+                <li><strong>Plazo:</strong> 30 días hábiles (incluye eliminación de backups)</li>
+            </ul>
+
+            <div class="warning-box">
+                <strong>¿QUÉ NO SE ELIMINA? (Restricciones Legales Válidas)</strong>
+                <ol>
+                    <li><strong>Datos Requeridos por Ley</strong> - RESTRICCIÓN: Art. 14 LFPDPPP
+                        <ul>
+                            <li>Auditoría fiscal requiere retención (SAT)</li>
+                            <li>Investigaciones penales pueden requerir datos</li>
+                            <li>Resoluciones judiciales pueden ordenar retención</li>
+                            <li><em>Plazo de retención:</em> Según lo requiera la ley aplicable</li>
+                        </ul>
+                    </li>
+                    <li><strong>Logs de Seguridad - Últimos 90 Días</strong> - RESTRICCIÓN: Art. 70 LFPDPPP
+                        <ul>
+                            <li>Registros de acceso (para auditoría de seguridad)</li>
+                            <li>Registros de transacciones (para investigar fraude)</li>
+                            <li>Registros de cambios de datos</li>
+                            <li><em>Justificación:</em> Proteger integridad del sistema</li>
+                            <li><em>Plazo de retención:</em> 90 días mínimo</li>
+                        </ul>
+                    </li>
+                    <li><strong>Datos Agregados/Anonimizados</strong> - RESTRICCIÓN: Art. 33 LFPDPPP
+                        <ul>
+                            <li>Estadísticas anónimas agregadas</li>
+                            <li>Embeddings vectoriales (no contienen PII)</li>
+                            <li>Datos de ML training (anonimizados)</li>
+                            <li><em>Justificación:</em> No son datos personales identificables</li>
+                        </ul>
+                    </li>
+                    <li><strong>Documentos Descargados por Otros Usuarios</strong> - RESTRICCIÓN: Art. 9 LFPDPPP
+                        <ul>
+                            <li>Si otros usuarios descargaron sus documentos, copias permanecen</li>
+                            <li>Responsabilidad compartida (usuario también es responsable)</li>
+                            <li><em>Justificación:</em> Otros usuarios tienen derechos sobre copias descargadas</li>
+                        </ul>
+                    </li>
+                    <li><strong>Datos Necesarios para Resolver Disputas</strong> - RESTRICCIÓN: Art. 14 LFPDPPP
+                        <ul>
+                            <li>Si hay demanda, datos se retienen hasta resolución</li>
+                            <li>Defensa legal puede requerir evidencia histórica</li>
+                            <li><em>Plazo:</em> Hasta resolución de conflicto</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <p><strong>Procedimiento de Cancelación:</strong></p>
+            <ol>
+                <li>Solicitar cancelación de cuenta</li>
+                <li>Plataforma verifica identidad</li>
+                <li>Se inicia proceso de eliminación (30 días)</li>
+                <li>Usuario recibe confirmación de complección</li>
+            </ol>
+
+            <p><strong>Excepciones que Aplicarán:</strong></p>
+            <ul>
+                <li>Usuario será informado de restricciones aplicables</li>
+                <li>Se retendrán solo datos legalmente requeridos</li>
+                <li>Plazo de 30 días EXCLUYE los datos no eliminables</li>
+            </ul>
+
+            <p><strong>Costo:</strong></p>
+            <ul>
+                <li>Cancelación: <strong>GRATUITO</strong> (sin costo)</li>
+            </ul>
+
+            <h3>5.5 Derecho de Oposición</h3>
+            
+            <p><strong>¿Qué es?</strong></p>
+            <p>El derecho a oponerse al tratamiento de datos para ciertos propósitos específicos.</p>
+
+            <p><strong>¿A Qué Puede Oponerse?</strong></p>
+            <ol>
+                <li><strong>Entrenamientos de Modelos de IA</strong>
+                    <ul>
+                        <li>Puede solicitar que sus documentos NO se usen para mejorar modelos</li>
+                        <li><em>Implementación:</em> Dentro de 5 días hábiles</li>
+                        <li><em>Efecto:</em> Servicios básicos siguen funcionando (sin personalización de IA)</li>
+                    </ul>
+                </li>
+                <li><strong>Análisis de Patrones de Uso</strong>
+                    <ul>
+                        <li>Puede oponerse a análisis de comportamiento</li>
+                        <li><em>Implementación:</em> Dentro de 5 días hábiles</li>
+                        <li><em>Efecto:</em> Sin recomendaciones personalizadas</li>
+                    </ul>
+                </li>
+                <li><strong>Marketing o Comunicaciones Futuras</strong>
+                    <ul>
+                        <li>Puede oponerse a recibir comunicaciones no esenciales</li>
+                        <li><em>Implementación:</em> Inmediata</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <p><strong>¿A Qué NO Puede Oponerse?</strong></p>
+            <ul>
+                <li>Procesamiento básico (crear cuenta, almacenar documentos)</li>
+                <li>Procesamiento por obligación legal (cumplimiento de leyes)</li>
+                <li>Transferencias internacionales requeridas para servicio</li>
+                <li>Seguridad del sistema (detección de fraude)</li>
+            </ul>
+
+            <p><strong>Procedimiento de Oposición:</strong></p>
+            <ol>
+                <li>Indicar el tipo de oposición</li>
+                <li>Plataforma implementa cambios (máximo 5 días)</li>
+                <li>Confirmación enviada al usuario</li>
+            </ol>
+
+            <p><strong>Costo:</strong></p>
+            <ul>
+                <li>Oposición: <strong>GRATUITO</strong> (sin costo)</li>
+            </ul>
+
+            <h3>5.6 Restricciones Válidas Conforme a LFPDPPP</h3>
+            <p>Las restricciones anteriores están AMPARADAS en la ley:</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Restricción</th>
+                        <th>Artículos LFPDPPP</th>
+                        <th>Justificación Legal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Datos técnicos de seguridad</td>
+                        <td>Art. 70</td>
+                        <td>Proteger seguridad del sistema</td>
+                    </tr>
+                    <tr>
+                        <td>Datos de terceros</td>
+                        <td>Art. 9</td>
+                        <td>Proteger privacidad de otros usuarios</td>
+                    </tr>
+                    <tr>
+                        <td>Datos anonimizados</td>
+                        <td>Art. 33</td>
+                        <td>No son datos personales</td>
+                    </tr>
+                    <tr>
+                        <td>Obligaciones legales</td>
+                        <td>Art. 14</td>
+                        <td>Cumplimiento obligatorio</td>
+                    </tr>
+                    <tr>
+                        <td>Resolución de disputas</td>
+                        <td>Art. 14</td>
+                        <td>Defensa legal de plataforma</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>INAI ha confirmado que estas restricciones son válidas y conformes a ley.</strong></p>
+
+            <h2>6. Domicilio y Medios de Contacto de la Plataforma</h2>
+            <p>Sus datos personales, específicamente las consultas y los contenidos que cargue para procesamiento, serán transferidos a terceros proveedores de servicios tecnológicos necesarios para cumplir con las finalidades descritas en este aviso.</p>
+
+            <p><strong>Proveedores de Terceros:</strong></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Proveedor</th>
+                        <th>Servicio</th>
+                        <th>Datos Transferidos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>DeepSeek / OpenAI</td>
+                        <td>Modelos de Lenguaje (LLM)</td>
+                        <td>Consultas de usuario, textos para procesamiento</td>
+                    </tr>
+                    <tr>
+                        <td>Pinecone / Weaviate</td>
+                        <td>Bases de Datos Vectoriales</td>
+                        <td>Embeddings, metadatos de documentos</td>
+                    </tr>
+                    <tr>
+                        <td>Amazon S3 / MinIO</td>
+                        <td>Almacenamiento de Archivos</td>
+                        <td>Documentos cargados</td>
+                    </tr>
+                    <tr>
+                        <td>PostgreSQL</td>
+                        <td>Base de Datos</td>
+                        <td>Metadatos, referencias, configuración</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><strong>Medidas de Seguridad:</strong></p>
+            <ul>
+                <li>Encriptación en tránsito (TLS 1.3)</li>
+                <li>Validación de acceso mediante JWT</li>
+                <li>Rate limiting y protección contra acceso no autorizado</li>
+                <li>Logs de auditoría para operaciones críticas</li>
+                <li>Contratos de confidencialidad con proveedores</li>
+            </ul>
+
+            <p>Estas transferencias son <strong>necesarias para la prestación del servicio</strong> y se realizarán con las medidas de seguridad adecuadas. Los proveedores terceros se comprometen a no utilizar sus datos para finalidades distintas a las acordadas.</p>
+
+            <h2>7. Retención de Datos Personales</h2>
+            <p>Sus datos personales serán conservados por el tiempo necesario para cumplir con las finalidades establecidas en este aviso, o mientras usted mantenga su cuenta activa.</p>
+
+            <p><strong>Políticas de Retención:</strong></p>
+            <ul>
+                <li><strong>Datos de identificación:</strong> Mientras esté activa la cuenta, más 1 año después de su desactivación</li>
+                <li><strong>Consultas y búsquedas:</strong> 1 año desde su última actividad</li>
+                <li><strong>Documentos cargados:</strong> Mientras los mantenga cargados en la biblioteca</li>
+                <li><strong>Materiales generados:</strong> Mientras usted los mantenga descargados o almacenados</li>
+                <li><strong>Logs de auditoría:</strong> 90 días para fines de seguridad</li>
+            </ul>
+
+            <p>Después de estos períodos, los datos serán eliminados de forma segura, excepto cuando la ley requiera conservarlos por más tiempo.</p>
+
+            <h2>8. Cambios a este Aviso de Privacidad</h2>
+            <p>La Plataforma se reserva el derecho de actualizar o modificar este Aviso de Privacidad en cualquier momento. Las modificaciones entrarán en vigor tan pronto como se publiquen en el sitio web.</p>
+
+            <p><strong>Notificación de Cambios:</strong></p>
+            <ul>
+                <li>Le notificaremos vía correo electrónico sobre cambios materiales</li>
+                <li>La fecha de última actualización se indicará al inicio de este documento</li>
+                <li>Su continuo uso de la Plataforma después de publicados los cambios constituye su aceptación</li>
+            </ul>
+
+            <h2>9. Derechos Adicionales</h2>
+            
+            <p><strong>Portabilidad de Datos:</strong></p>
+            <p>Usted tiene derecho a solicitar una copia de sus datos personales en formato estructurado y legible, para su transferencia a otro servicio.</p>
+
+            <p><strong>Revocación del Consentimiento:</strong></p>
+            <p>Si la Plataforma solicitó su consentimiento para algún tratamiento, usted puede revocarlo en cualquier momento sin afectar la legalidad del tratamiento anterior.</p>
+
+            <p><strong>Información sobre Decisiones Automatizadas:</strong></p>
+            <p>Si alguna decisión sobre usted está basada únicamente en tratamiento automatizado, usted tiene derecho a:</p>
+            <ul>
+                <li>Solicitar revisión manual</li>
+                <li>Expresar su punto de vista</li>
+                <li>Obtener explicación de la decisión</li>
+            </ul>
+
+            <h2>10. Contacto con la Autoridad de Protección de Datos</h2>
+            <p>Si considera que el tratamiento de sus datos personales no respeta lo establecido en este aviso o en la normativa aplicable, puede presentar una reclamación ante la autoridad competente de protección de datos en su jurisdicción.</p>
+
+            <p><strong>Para México:</strong></p>
+            <ul>
+                <li>Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI)</li>
+                <li>Sitio web: <a href="http://www.inai.org.mx" target="_blank" style="color: #2a5298;">www.inai.org.mx</a></li>
+            </ul>
+
+            <div class="section-divider"></div>
+
+            <div class="faq">
+                <h2 style="border: none; padding: 0; margin: 0 0 30px 0;">Preguntas Frecuentes Sobre Privacidad</h2>
+
+                <h3>¿Venderá Plataforma Educativa IA mis datos a terceros?</h3>
+                <p>No. Nunca vendemos datos personales. Solo compartimos información con proveedores de servicios tecnológicos necesarios para operar la Plataforma, bajo contrato de confidencialidad.</p>
+
+                <h3>¿Puedo eliminar mi cuenta y todos mis datos?</h3>
+                <p>Sí. Puede solicitar la cancelación de su cuenta a través de la sección de configuración. Eliminaremos sus datos personales en el plazo establecido, aunque algunos datos agregados pueden retenerse para fines estadísticos.</p>
+
+                <h3>¿Cómo se protegen mis documentos en la biblioteca?</h3>
+                <p>Sus documentos se almacenan encriptados en servidores seguros. Solo usted (y los usuarios que autorice) pueden acceder a ellos.</p>
+
+                <h3>¿Qué pasa con mis consultas al asistente?</h3>
+                <p>Las consultas se procesan a través del LLM (DeepSeek/OpenAI) para generarle respuestas. Estas consultas se almacenan en historial con fines de mejora del servicio, pero se separan de su identidad personal.</p>
+
+                <h3>¿Cómo puedo reportar un problema de privacidad?</h3>
+                <p>Esto será especificado próximamente cuando se establezcan los medios de contacto de la Plataforma.</p>
+            </div>
+
+            <div class="acceptance-section">
+                <h3>Aceptación de Términos</h3>
+                <p>Al utilizar Plataforma Educativa IA, usted reconoce haber leído, comprendido y aceptado en su totalidad este Aviso de Privacidad, así como todos los términos y condiciones aquí establecidos.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Plataforma Educativa IA</strong></p>
+            <p>Plataforma Educativa Inteligente</p>
+            <p style="margin-top: 20px; font-size: 0.85em; opacity: 0.8;">
+                Este documento constituye un aviso legal vinculante.<br>
+                Para consultas sobre privacidad, contacte a través de los medios especificados en este aviso.
+            </p>
+            <p style="margin-top: 15px; opacity: 0.7; font-size: 0.8em;">
+                © 2024 Plataforma Educativa IA. Todos los derechos reservados.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
